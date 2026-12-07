@@ -1,3 +1,7 @@
+{ inputs, ... }:
 {
-  nixpkgs.config.allowUnfree = true;
+  nixpkgs = {
+    config.allowUnfree = true;
+    overlays = [ inputs.spotx-nix.overlays.default ];
+  };
 }

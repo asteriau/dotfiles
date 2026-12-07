@@ -80,6 +80,22 @@
         "type": "github"
       }
     },
+    "flake-compat_4": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1767039857,
+        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": [
@@ -615,9 +631,48 @@
         "nix-index-db": "nix-index-db",
         "nixpkgs": "nixpkgs_2",
         "quickshell": "quickshell",
+        "spotx-nix": "spotx-nix",
         "systems": "systems_2",
         "tailray": "tailray",
         "treefmt-nix": "treefmt-nix"
+      }
+    },
+    "spotx-bash": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796336286,
+        "narHash": "sha256-lQYVIu2s2nDnG/EyvrrvCPw6h/I0mJAP8q6SuqH0uUQ=",
+        "owner": "SpotX-Official",
+        "repo": "SpotX-Bash",
+        "rev": "f0d12b1a0904ca026e283505e4fb6428748d70be",
+        "type": "github"
+      },
+      "original": {
+        "owner": "SpotX-Official",
+        "repo": "SpotX-Bash",
+        "type": "github"
+      }
+    },
+    "spotx-nix": {
+      "inputs": {
+        "flake-compat": "flake-compat_4",
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "spotx-bash": "spotx-bash"
+      },
+      "locked": {
+        "lastModified": 1796371195,
+        "narHash": "sha256-eSSxfrZhE4L9WaYeMxOoIWTqqcAzwqkL2Vf8XQjCGlY=",
+        "owner": "SpotX-Official",
+        "repo": "SpotX-Nix",
+        "rev": "95cae694e7514885f22d8bd7d8f68777643853e5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "SpotX-Official",
+        "repo": "SpotX-Nix",
+        "type": "github"
       }
     },
     "systems": {
