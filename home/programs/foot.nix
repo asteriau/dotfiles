@@ -39,21 +39,36 @@ let
 
     # Ctrl+Shift+C sends ^C since Ctrl+C is copy above
     text-bindings."\\x03" = "Control+Shift+c";
+
+    # Paradise, the shell's palette; foot picks the section by the desktop's colour scheme
+    colors-dark = paradise;
+    colors-light = paradise;
   };
-  colors = "~/.local/state/quickshell/user/generated/terminal/foot.ini";
+  paradise = {
+    foreground = "e8e3e3";
+    background = "151515";
+    regular0 = "151515";
+    regular1 = "b66467";
+    regular2 = "8c977d";
+    regular3 = "d9bc8c";
+    regular4 = "8da3b9";
+    regular5 = "a988b0";
+    regular6 = "8aa6a2";
+    regular7 = "e8e3e3";
+    bright0 = "424242";
+    bright1 = "b66467";
+    bright2 = "8c977d";
+    bright3 = "d9bc8c";
+    bright4 = "8da3b9";
+    bright5 = "a988b0";
+    bright6 = "8aa6a2";
+    bright7 = "e8e3e3";
+    selection-foreground = "e8e3e3";
+    selection-background = "424242";
+  };
 in
 {
   home.packages = [ pkgs.foot ];
 
-  # `include` must come before any section, which programs.foot cannot do.
-  # The palette is written by the shell's applycolor.sh so the window opens
-  # already coloured instead of flashing the default black.
-  xdg.configFile."foot/foot.ini".text = ''
-    include=${colors}
-  ''
-  + lib.generators.toINI { } settings;
-
-  home.activation.footColors = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
-    [ -e ${colors} ] || run install -Dm644 /dev/null ${colors}
-  '';
+  xdg.configFile."foot/foot.ini".text = lib.generators.toINI { } settings;
 }
