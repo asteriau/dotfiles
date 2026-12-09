@@ -57,10 +57,17 @@
     # Not following nixpkgs on purpose: keeps hyprland.cachix.org hits.
     hyprland.url = "github:hyprwm/hyprland";
 
-    # The commit end-4 pins in sdata/dist-arch/illogical-impulse-quickshell-git (v0.3.2).
     quickshell = {
       url = "github:quickshell-mirror/quickshell/4f508be500dea6e5732cc3d50382a0048b17e7b1";
       inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    # The local checkout until it's pushed; then github:asteriau/tachyon.
+    tachyon = {
+      url = "git+file:///home/laura/Documents/code/Tachyon";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.quickshell.follows = "quickshell";
+      inputs.home-manager.follows = "hm";
     };
   };
 
@@ -86,7 +93,6 @@
               pkgs.deadnix
               pkgs.nil
               pkgs.treefmt
-              pkgs.qt6.qtdeclarative # qmlls for editing home/quickshell/tachyon
             ];
             env.DIRENV_LOG_FORMAT = "";
             shellHook = config.pre-commit.installationScript;

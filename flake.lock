@@ -633,6 +633,7 @@
         "quickshell": "quickshell",
         "spotx-nix": "spotx-nix",
         "systems": "systems_2",
+        "tachyon": "tachyon",
         "tailray": "tailray",
         "treefmt-nix": "treefmt-nix"
       }
@@ -703,6 +704,32 @@
         "owner": "nix-systems",
         "repo": "default-linux",
         "type": "github"
+      }
+    },
+    "tachyon": {
+      "inputs": {
+        "home-manager": [
+          "hm"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "quickshell": [
+          "quickshell"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796853043,
+        "narHash": "sha256-UX2ENH8B90mRJOZXSJE3oJdp3UiMwZpmAEe+0NotSmU=",
+        "ref": "refs/heads/main",
+        "rev": "0841e02e4264ec2cc6c33590a7d658fcbf2ae044",
+        "revCount": 93,
+        "type": "git",
+        "url": "file:///home/laura/Documents/code/Tachyon"
+      },
+      "original": {
+        "type": "git",
+        "url": "file:///home/laura/Documents/code/Tachyon"
       }
     },
     "tailray": {
