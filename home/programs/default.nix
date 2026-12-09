@@ -7,7 +7,7 @@
     ./foot.nix
     ./fuzzel.nix
     ./games.nix
-    ./hyprlock.nix
+    ./hypridle.nix
     ./misc.nix
     ./mpv.nix
     ./spotify.nix
@@ -15,7 +15,6 @@
     ./tailray.nix
     ./theming.nix
     ./vscode.nix
-    ./wlogout.nix
     ./xdg.nix
   ];
 }
