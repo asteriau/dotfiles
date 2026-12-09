@@ -1,7 +1,7 @@
 { inputs, profile, ... }:
 {
   imports = [
-    ./quickshell
+    ./tachyon.nix
     ./programs
     ./terminal
     inputs.nix-index-db.homeModules.nix-index
