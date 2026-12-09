@@ -16,10 +16,6 @@ require("hyprland.execs")
 require("hyprland.general")
 require("hyprland.rules")
 require("hyprland.colors")
--- matugen writes the live palette here; the shipped colors.lua is the default
-if is_file_exists(HOME .. "/.config/hypr/hyprland/colors.lua") then
-    require(HOME .. "/.config/hypr/hyprland/colors.lua")
-end
 require("hyprland.keybinds")
 
 -- Custom configurations --
@@ -42,12 +38,4 @@ if is_file_exists(HOME .. "/.config/hypr/workspaces.lua") then
 end
 if is_file_exists(HOME .. "/.config/hypr/monitors.lua") then
     require(HOME .. "/.config/hypr/monitors.lua")
-end
-
--- Shell overrides --
--- the settings app writes this file; home/quickshell/state.nix seeds it from the shipped default
-if is_file_exists(HOME .. "/.config/hypr/hyprland/shellOverrides/main.lua") then
-    require(HOME .. "/.config/hypr/hyprland/shellOverrides/main.lua")
-else
-    require("hyprland.shellOverrides.main")
 end
