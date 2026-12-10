@@ -1,5 +1,5 @@
 # upstream dots/.config/kdeglobals as an attrset; rendered with lib.generators.toINI.
-# kde-material-you-colors rewrites the seeded copy, so values here only matter before the first wallpaper.
+# Seeded once as a writable copy, so apps can still change it afterwards.
 {
   "ColorEffects:Disabled" = {
     "ChangeSelectionColor" = "";
