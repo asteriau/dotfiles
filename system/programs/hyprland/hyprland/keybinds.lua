@@ -1,10 +1,5 @@
 require("hyprland.lib")
 require("hyprland.variables")
-if is_file_exists(HOME .. "/.config/hypr/custom/variables.lua") then
-    require(HOME .. "/.config/hypr/custom/variables.lua")
-end
-
-local hyprScripts = "/etc/xdg/hypr/hyprland/scripts"
 
 hl.bind("SUPER + SUPER_L", hl.dsp.global("tachyon:super"), { description = "Shell: Toggle search" })
 hl.bind("SUPER + SUPER_R", hl.dsp.global("tachyon:super"))
@@ -22,19 +17,16 @@ hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO
     { locked = true, repeating = true })
 
 --##! Utilities
---# Screenshot, Record, Color picker, Clipboard history
+--# Screenshot, Record, Emoji, Color picker, Clipboard history
 hl.bind("SUPER + V", hl.dsp.global("tachyon:clipboard"), { description = "Utilities: Clipboard history" })
-hl.bind("SUPER + Period", hl.dsp.exec_cmd("pkill fuzzel || " .. hyprScripts .. "/fuzzel-emoji.sh copy"),
-    { description = "Utilities: Emoji" })
+hl.bind("SUPER + Period", hl.dsp.global("tachyon:emoji"), { description = "Utilities: Emoji" })
 hl.bind("SUPER + SHIFT + S", hl.dsp.global("tachyon:region"), { description = "Utilities: Screen snip" })
 --# Color picker
 hl.bind("SUPER + SHIFT + C", hl.dsp.exec_cmd("hyprpicker -a"),
     { description = "Utilities: Pick a colour" })
 --# Recording stuff
 hl.bind("SUPER + SHIFT + R", hl.dsp.global("tachyon:record"), { locked = true, description = "Utilities: Record a region" })
-hl.bind("SUPER + ALT + R", hl.dsp.global("tachyon:record"), { locked = true })
 hl.bind("CTRL + ALT + R", hl.dsp.global("tachyon:record-screen"), { locked = true, description = "Utilities: Record the screen" })
-hl.bind("SUPER + SHIFT + ALT + R", hl.dsp.global("tachyon:record-screen-sound"), { locked = true, description = "Utilities: Record the screen with sound" })
 --# Fullscreen screenshot
 local grimhyprctl = "grim -o \"$(hyprctl activeworkspace -j | jq -r '.monitor')\""
 hl.bind("Print", hl.dsp.exec_cmd(grimhyprctl .. " - | wl-copy"),
@@ -44,10 +36,6 @@ hl.bind("CTRL + Print", hl.dsp.exec_cmd(
     grimhyprctl .. " $(xdg-user-dir PICTURES)/Screenshots/Screenshot_\"$(date '+%Y-%m-%d_%H.%M.%S')\".png"
 ), { locked = true, non_consuming = true, description = "Utilities: Screenshot and save it" })
 hl.bind("CTRL + Print", hl.dsp.exec_cmd(grimhyprctl .. " - | wl-copy"), { locked = true, non_consuming = true })
---# AI
-hl.bind("SUPER + SHIFT + ALT + mouse:273", hl.dsp.exec_cmd(hyprScripts .. "/ai/primary-buffer-query.sh"),
-    { description = "Utilities: Summarise the selection" })
--- (requires a running ollama model)
 
 --##! Screen
 --# Zoom
@@ -292,8 +280,6 @@ hl.bind("CTRL + ALT + T", hl.dsp.exec_cmd(terminal))
 hl.bind("SUPER + E", hl.dsp.exec_cmd(fileManager), { description = "Apps: File manager" })
 hl.bind("SUPER + W", hl.dsp.exec_cmd(browser), { description = "Apps: Browser" })
 hl.bind("SUPER + C", hl.dsp.exec_cmd(codeEditor), { description = "Apps: Code editor" })
-hl.bind("CTRL + SUPER + SHIFT + ALT + W", hl.dsp.exec_cmd(officeSoftware), { description = "Apps: Office software" })
-hl.bind("SUPER + X", hl.dsp.exec_cmd(textEditor), { description = "Apps: Text editor" })
 hl.bind("CTRL + SUPER + V", hl.dsp.exec_cmd(volumeMixer), { description = "Apps: Volume mixer" })
 hl.bind("SUPER + I", hl.dsp.global("tachyon:settings"), { description = "Apps: Settings" })
 hl.bind("CTRL + SHIFT + Escape", hl.dsp.exec_cmd(taskManager), { description = "Apps: Task manager" })
