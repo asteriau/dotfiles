@@ -6,8 +6,8 @@ end
 
 local hyprScripts = "/etc/xdg/hypr/hyprland/scripts"
 
-hl.bind("SUPER + SUPER_L", hl.dsp.global("tachyon:launcher"), { description = "Shell: Toggle search" })
-hl.bind("SUPER + SUPER_R", hl.dsp.global("tachyon:launcher"))
+hl.bind("SUPER + SUPER_L", hl.dsp.global("tachyon:super"), { description = "Shell: Toggle search" })
+hl.bind("SUPER + SUPER_R", hl.dsp.global("tachyon:super"))
 hl.bind("SUPER + N", hl.dsp.global("tachyon:sidebar"), { description = "Shell: Toggle sidebar" })
 hl.bind("SUPER + Slash", hl.dsp.global("tachyon:cheatsheet"), { description = "Shell: Toggle cheatsheet" })
 hl.bind("SUPER + M", hl.dsp.global("tachyon:player"), { description = "Shell: Toggle media controls" })
