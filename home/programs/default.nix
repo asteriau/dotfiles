@@ -5,7 +5,6 @@
     ./dolphin.nix
     ./fish.nix
     ./foot.nix
-    ./fuzzel.nix
     ./games.nix
     ./hypridle.nix
     ./misc.nix

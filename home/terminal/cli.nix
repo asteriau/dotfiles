@@ -2,15 +2,25 @@
 {
   home.packages = with pkgs; [
     chafa
+    curl
     duf
     dust
+    eza
     fd
+    ffmpeg
+    file
+    imagemagick
     jaq
     nitch
+    psmisc
     ripdrag
+    ripgrep
     sshfs
     unrar
     unzip
+    util-linux
+    wget
+    xdg-utils
     zip
   ];
 

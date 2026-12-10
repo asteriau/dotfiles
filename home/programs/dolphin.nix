@@ -21,7 +21,8 @@ in
 {
   home.packages = with pkgs.kdePackages; [
     dolphin
-    systemsettings # upstream illogical-impulse-kde; settingsApp fallback in variables.lua
+    kimageformats
+    systemsettings
   ];
 
   home.activation.dolphinSeed = lib.hm.dag.entryAfter [ "writeBoundary" "linkGeneration" ] ''

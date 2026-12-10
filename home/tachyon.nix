@@ -9,47 +9,16 @@
     lxqt.pavucontrol-qt
     playerctl
     easyeffects
-    ffmpeg
     wireplumber
-    libdbusmenu-gtk3
-
     brightnessctl
-    ddcutil
-
     bc
-    ripgrep
     cliphist
-    eza
-    curl
-    wget
     jq
-    file
-    psmisc
-    util-linux
-    xdg-user-dirs
-    xdg-utils
-
+    grim
     wl-clipboard
+    xdg-user-dirs
     hyprpicker
     nwg-displays
     libnotify
-
-    kdePackages.kimageformats
-
-    pulseaudio
-    slurp
-    grim
-
-    upower
-    wtype
-    ydotool
-
-    fuzzel
-    glib
-    imagemagick
-    libqalculate
-
-    libsecret
-    networkmanager
   ];
 }
