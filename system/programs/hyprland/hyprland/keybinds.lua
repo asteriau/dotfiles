@@ -33,6 +33,8 @@ hl.bind("SUPER + SHIFT + C", hl.dsp.exec_cmd("hyprpicker -a"),
 --# Recording stuff
 hl.bind("SUPER + SHIFT + R", hl.dsp.global("tachyon:record"), { locked = true, description = "Utilities: Record a region" })
 hl.bind("SUPER + ALT + R", hl.dsp.global("tachyon:record"), { locked = true })
+hl.bind("CTRL + ALT + R", hl.dsp.global("tachyon:record-screen"), { locked = true, description = "Utilities: Record the screen" })
+hl.bind("SUPER + SHIFT + ALT + R", hl.dsp.global("tachyon:record-screen-sound"), { locked = true, description = "Utilities: Record the screen with sound" })
 --# Fullscreen screenshot
 local grimhyprctl = "grim -o \"$(hyprctl activeworkspace -j | jq -r '.monitor')\""
 hl.bind("Print", hl.dsp.exec_cmd(grimhyprctl .. " - | wl-copy"),
