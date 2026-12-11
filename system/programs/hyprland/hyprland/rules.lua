@@ -11,6 +11,9 @@ hl.window_rule({match = {title = "^(Open File)(.*)$" },                      cen
 hl.window_rule({match = {title = "^(Open File)(.*)$" },                      float = true})
 hl.window_rule({match = {title = "^(Select a File)(.*)$" },                  center = true})
 hl.window_rule({match = {title = "^(Select a File)(.*)$" },                  float = true})
+hl.window_rule({match = {title = "^(Choose wallpaper)(.*)$" },               center = true})
+hl.window_rule({match = {title = "^(Choose wallpaper)(.*)$" },               float = true})
+hl.window_rule({match = {title = "^(Choose wallpaper)(.*)$" },               size = {"(monitor_w*0.60)", "(monitor_h*0.65)"} })
 hl.window_rule({match = {title = "^(Open Folder)(.*)$" },                    center = true})
 hl.window_rule({match = {title = "^(Open Folder)(.*)$" },                    float = true})
 hl.window_rule({match = {title = "^(Select the mod file to import)(.*)$" },  center = true}) -- Gale
