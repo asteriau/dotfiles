@@ -1,0 +1,119 @@
+/* Firefox in the shell's palette, through Firefox's own design tokens so
+   the layout stays Firefox's. Firefox's styles outrank this sheet unless
+   it says !important. */
+
+:root {
+  --shell-bg: #151515;
+  --shell-sunken: #101010;
+  --shell-card: #1c1c1c;
+  --shell-raised: #262626;
+  --shell-fg: #e8e3e3;
+  --shell-fg2: #9a9595;
+  --shell-fg3: #6f6b6b;
+  --shell-accent: #8da3b9;
+  --shell-hair: rgba(232, 227, 227, 0.07);
+  --shell-ctl: rgba(232, 227, 227, 0.06);
+  --shell-ctl-active: rgba(232, 227, 227, 0.1);
+
+  font-family: "Google Sans Flex", sans-serif !important;
+
+  --color-accent-primary: var(--shell-accent) !important;
+  --color-accent-primary-hover: var(--shell-accent) !important;
+  --color-accent-primary-active: var(--shell-accent) !important;
+  --focus-outline-color: var(--shell-accent) !important;
+
+  --toolbox-background-color: var(--shell-bg) !important;
+  --toolbox-background-image: none !important;
+  --lwt-accent-color: var(--shell-bg) !important;
+  --lwt-accent-color-inactive: var(--shell-bg) !important;
+  --lwt-text-color: var(--shell-fg) !important;
+  --toolbox-background-color-inactive: var(--shell-bg) !important;
+  --toolbox-text-color: var(--shell-fg) !important;
+  --toolbox-text-color-inactive: var(--shell-fg2) !important;
+  --toolbarbutton-background-color-hover: var(--shell-ctl) !important;
+  --toolbarbutton-background-color-active: var(--shell-ctl-active) !important;
+  --toolbarbutton-border-radius: 10px !important;
+  --tabs-navbar-separator-color: transparent !important;
+  --chrome-content-separator-color: transparent !important;
+  --content-area-shadow: none !important;
+  --tabpanel-background-color: var(--shell-bg) !important;
+  --content-area-start-radius: 12px !important;
+
+  --tab-border-radius: 10px !important;
+  --tab-background-color-selected: var(--shell-raised) !important;
+  --tab-background-color-hover: var(--shell-ctl) !important;
+  --tab-text-color: var(--shell-fg2) !important;
+  --tab-text-color-hover: var(--shell-fg) !important;
+  --tab-text-color-selected: var(--shell-fg) !important;
+  --tab-box-shadow-selected: none !important;
+  --tab-border-color-selected: transparent !important;
+
+  --urlbar-border-radius: 10px !important;
+  --urlbarview-border-radius: 14px !important;
+
+  --panel-border-radius: 14px !important;
+  --popup-border-radius: 14px !important;
+  --panel-menuitem-border-radius: 10px !important;
+  --arrowpanel-background: var(--shell-bg) !important;
+  --arrowpanel-color: var(--shell-fg) !important;
+  --arrowpanel-border-color: var(--shell-hair) !important;
+
+  --background-color-box: var(--shell-card) !important;
+  --background-color-canvas: var(--shell-bg) !important;
+  --sidebar-background-color: var(--shell-bg) !important;
+  --sidebar-text-color: var(--shell-fg) !important;
+
+  --toolbarbutton-icon-fill-attention: var(--shell-accent) !important;
+  --toolbar-background-color: var(--shell-bg) !important;
+  --toolbar-text-color: var(--shell-fg) !important;
+  --toolbarbutton-icon-fill: var(--shell-fg2) !important;
+  --toolbar-field-background-color: var(--shell-card) !important;
+  --toolbar-field-background-color-focus: var(--shell-card) !important;
+  --toolbar-field-border-color: transparent !important;
+  --toolbar-field-border-color-focus: transparent !important;
+  --toolbar-field-text-color: var(--shell-fg) !important;
+  --toolbar-field-text-color-focus: var(--shell-fg) !important;
+  --panel-background-color: var(--shell-bg) !important;
+  --panel-text-color: var(--shell-fg) !important;
+  --panel-border-color: var(--shell-hair) !important;
+}
+
+#TabsToolbar {
+  padding-inline: 6px !important;
+}
+
+#tabbrowser-tabbox {
+  padding: 0 6px 6px !important;
+}
+
+#tabbrowser-tabpanels > :not(.split-view-panel) .browserContainer {
+  border: none !important;
+  border-radius: var(--content-area-start-radius) !important;
+  overflow: clip !important;
+}
+
+#tabbrowser-tabs:not([closebuttons="activetab"])
+  .tabbrowser-tab:not([selected], :hover)
+  .tab-close-button {
+  visibility: hidden !important;
+}
+
+:is(
+  #tracking-protection-icon-container,
+  #reader-mode-button,
+  #picture-in-picture-button,
+  #taskbar-tabs-button,
+  #translations-button,
+  #split-view-button,
+  #share-button,
+  #pageActionButton,
+  #star-button-box,
+  #ai-action-button,
+  #smartwindow-ask-button
+) {
+  display: none !important;
+}
+
+#urlbar:not([searchmode]) .searchmode-switcher {
+  display: none !important;
+}

@@ -1,0 +1,11 @@
+@-moz-document url("about:newtab"), url("about:home") {
+  :root {
+    --newtab-background-color: #151515 !important;
+    --newtab-background-color-secondary: #1c1c1c !important;
+    --newtab-background-card: #1c1c1c !important;
+    --newtab-primary-action-background: #8da3b9 !important;
+    --color-accent-primary: #8da3b9 !important;
+    --color-accent-primary-hover: #8da3b9 !important;
+    --color-accent-primary-active: #8da3b9 !important;
+  }
+}
