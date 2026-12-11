@@ -28,14 +28,8 @@ hl.bind("SUPER + SHIFT + C", hl.dsp.exec_cmd("hyprpicker -a"),
 hl.bind("SUPER + SHIFT + R", hl.dsp.global("tachyon:record"), { locked = true, description = "Utilities: Record a region" })
 hl.bind("CTRL + ALT + R", hl.dsp.global("tachyon:record-screen"), { locked = true, description = "Utilities: Record the screen" })
 --# Fullscreen screenshot
-local grimhyprctl = "grim -o \"$(hyprctl activeworkspace -j | jq -r '.monitor')\""
-hl.bind("Print", hl.dsp.exec_cmd(grimhyprctl .. " - | wl-copy"),
-    { locked = true, description = "Utilities: Screenshot to clipboard" })
-hl.bind("CTRL + Print", hl.dsp.exec_cmd(
-    "mkdir -p $(xdg-user-dir PICTURES)/Screenshots && " ..
-    grimhyprctl .. " $(xdg-user-dir PICTURES)/Screenshots/Screenshot_\"$(date '+%Y-%m-%d_%H.%M.%S')\".png"
-), { locked = true, non_consuming = true, description = "Utilities: Screenshot and save it" })
-hl.bind("CTRL + Print", hl.dsp.exec_cmd(grimhyprctl .. " - | wl-copy"), { locked = true, non_consuming = true })
+hl.bind("Print", hl.dsp.global("tachyon:screenshot"), { locked = true, description = "Utilities: Screenshot to clipboard" })
+hl.bind("CTRL + Print", hl.dsp.global("tachyon:screenshot-save"), { locked = true, description = "Utilities: Screenshot and save it" })
 
 --##! Screen
 --# Zoom
