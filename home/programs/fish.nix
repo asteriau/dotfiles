@@ -6,6 +6,7 @@
       set fish_greeting
 
       function starship_transient_prompt_func
+          echo
           starship module character
       end
       if test "$TERM" != "linux"
