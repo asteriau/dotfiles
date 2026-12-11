@@ -4,10 +4,12 @@ let
     main = {
       term = "xterm-256color";
       title = "foot";
-      font = "JetBrainsMono Nerd Font:size=11";
+      font = "JetBrainsMono Nerd Font:size=12:style=Light";
+      font-bold = "JetBrainsMono Nerd Font:size=12:style=Medium";
+      line-height = "24px";
       letter-spacing = 0;
       dpi-aware = "no";
-      pad = "25x25";
+      pad = "32x27";
       bold-text-in-bright = "no";
     };
 
