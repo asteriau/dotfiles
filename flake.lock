@@ -719,11 +719,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796853043,
-        "narHash": "sha256-UX2ENH8B90mRJOZXSJE3oJdp3UiMwZpmAEe+0NotSmU=",
+        "lastModified": 1797008270,
+        "narHash": "sha256-UTNRvxXvQE57aNcxpPdFPSZmMlP+WAgcz2A+k4sD6Tw=",
         "ref": "refs/heads/main",
-        "rev": "0841e02e4264ec2cc6c33590a7d658fcbf2ae044",
-        "revCount": 93,
+        "rev": "643a19f12e5bb487e46a30d2eed37e1a54bb2783",
+        "revCount": 136,
         "type": "git",
         "url": "file:///home/laura/Documents/code/Tachyon"
       },
