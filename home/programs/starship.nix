@@ -1,96 +1,55 @@
 {
-  # end-4's dots/.config/starship.toml
   programs.starship = {
     enable = true;
-    enableFishIntegration = false; # fish.nix carries upstream's init verbatim
+    enableFishIntegration = false;
     settings = {
-      add_newline = false;
-      format = "$cmd_duration $directory$git_branch\n  $character";
-      fill = {
-        symbol = "-";
-        style = "fg:245";
-      };
-      character = {
-        success_symbol = "[ ](bold fg:243)";
-        error_symbol = "[ ](bold fg:244)";
-      };
-      package = {
-        disabled = true;
-      };
-      git_branch = {
-        style = "bg: 252";
-        symbol = "󰘬";
-        truncation_length = 12;
-        truncation_symbol = "";
-        format = " 󰜥 [](bold fg:252)[$symbol $branch(:$remote_branch)](fg:235 bg:252)[ ](bold fg:252)";
-      };
-      git_commit = {
-        commit_hash_length = 4;
-        tag_symbol = " ";
-      };
-      git_state = {
-        format = "[\\($state( $progress_current of $progress_total)\\)]($style) ";
-        cherry_pick = "[🍒 PICKING](bold red)";
-      };
-      git_status = {
-        conflicted = " 🏳 ";
-        ahead = " 🏎💨 ";
-        behind = " 😰 ";
-        diverged = " 😵 ";
-        untracked = " 🤷 ‍";
-        stashed = " 📦 ";
-        modified = " 📝 ";
-        staged = "[++\\($count\\)](green)";
-        renamed = " ✍️ ";
-        deleted = " 🗑 ";
-      };
-      hostname = {
-        ssh_only = false;
-        format = "[•$hostname](bg:252 bold fg:235)[](bold fg:252)";
-        trim_at = ".companyname.com";
-        disabled = false;
-      };
-      line_break = {
-        disabled = false;
-      };
-      memory_usage = {
-        disabled = true;
-        threshold = -1;
-        symbol = " ";
-        style = "bold dimmed green";
-      };
-      time = {
-        disabled = true;
-        format = "🕙[\\[ $time \\]]($style) ";
-        time_format = "%T";
-      };
-      username = {
-        style_user = "bold bg:252 fg:235";
-        style_root = "red bold";
-        format = "[](bold fg:252)[$user]($style)";
-        disabled = false;
-        show_always = true;
-      };
+      add_newline = true;
+      format = "$directory$git_branch$git_status$nix_shell$character";
+      right_format = "$cmd_duration";
+
       directory = {
-        home_symbol = " ";
-        read_only = "  ";
-        style = "bg:255 fg:240";
-        truncation_length = 2;
-        truncation_symbol = ".../";
-        format = "[](bold fg:255)[󰉋 → $path]($style)[](bold fg:255)";
-        substitutions = {
-          Desktop = "  ";
-          Documents = "  ";
-          Downloads = "  ";
-          Music = " 󰎈 ";
-          Pictures = "  ";
-          Videos = "  ";
-          GitHub = " 󰊤 ";
-        };
+        format = "[$path]($style) ";
+        style = "none";
+        truncation_length = 3;
+        truncate_to_repo = true;
+        read_only = "";
       };
+
+      git_branch = {
+        format = "[$branch]($style) ";
+        style = "#9a9595";
+      };
+
+      git_status = {
+        format = "([$all_status$ahead_behind]($style) )";
+        style = "#9a9595";
+        staged = "✓";
+        modified = "✶";
+        deleted = "✗";
+        stashed = "≡";
+        untracked = "?";
+        renamed = "»";
+        ahead = "⇡";
+        behind = "⇣";
+        diverged = "⇕";
+        conflicted = "[=](red)";
+      };
+
+      nix_shell = {
+        format = "[nix]($style) ";
+        style = "blue";
+        heuristic = false;
+      };
+
+      character = {
+        success_symbol = "[›](#9a9595)";
+        error_symbol = "[›](red)";
+      };
+
       cmd_duration = {
-        min_time = 0;
-        format = "[](bold fg:252)[󰪢 $duration](bold bg:252 fg:235)[](bold fg:252)";
+        min_time = 2000;
+        format = "[$duration]($style)";
+        style = "#9a9595";
       };
     };
   };
