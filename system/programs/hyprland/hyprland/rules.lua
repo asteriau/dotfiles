@@ -91,7 +91,7 @@ hl.layer_rule({ match = { namespace = "gtk-layer-shell" }, ignore_alpha = 0})
 
 -- Tachyon draws its own motion and blur
 hl.layer_rule({ match = { namespace = "tachyon-.*" }, no_anim = true})
-hl.window_rule({ match = { class = "^(org.quickshell)$", title = "^(Settings)$" }, float = true, size = { 1100, 750 }, center = true })
+hl.window_rule({ match = { class = "^(org.quickshell)$", title = "^(Settings)$" }, float = true, size = { 840, 640 }, center = true })
 
 -- Launchers need to be FAST
 hl.layer_rule({ match = { namespace = "gtk4-layer-shell" }, no_anim = true})
