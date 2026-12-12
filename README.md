@@ -66,7 +66,7 @@ Currently, my widgets are created using [QuickShell](https://github.com/quickshe
 <details>
 <summary>🌙</summary>
 
-![Dark Mode Preview](https://github.com/asteriau/dotfiles/blob/main/assets/repo/preview-dark.png?raw=true)
+![Dark Mode Preview](assets/repo/preview-dark.png)
 
 </details>
 <details>
@@ -75,18 +75,6 @@ Currently, my widgets are created using [QuickShell](https://github.com/quickshe
 </summary>
 insert catppuccin latte brainrot
 </details>
-
-# 🛣️ Roadmap
-
-Things I want to get done eventually
-
-- [ ] Cross distro installation (probably doable via nix profile)
-- [ ] Logout menu (currently my old wlogout)
-- [ ] Login menu (currently just launches with greetd)
-- [ ] Alt tab menu (kind of like end-4's window picker)
-- [ ] Quick toggle editor for the sidebar 
-- [ ] A more user friendly & modular way to make custom theme presets
-- [ ] Refactor and document everything properly so ppl can add new modules easily
 
 # 💾 Resources
 
