@@ -718,15 +718,15 @@
       "locked": {
         "lastModified": 1797448760,
         "narHash": "sha256-HN1utQPPGIQ5FnNdr3F2q2WGwUIFt3M5GnFBlF5/8VM=",
-        "ref": "refs/heads/main",
+        "owner": "asteriau",
+        "repo": "tachyon",
         "rev": "716ce8f7641c630921ce17a94c07a6a239ce5be2",
-        "revCount": 120,
-        "type": "git",
-        "url": "file:///home/laura/Documents/code/Tachyon"
+        "type": "github"
       },
       "original": {
-        "type": "git",
-        "url": "file:///home/laura/Documents/code/Tachyon"
+        "owner": "asteriau",
+        "repo": "tachyon",
+        "type": "github"
       }
     },
     "tailray": {

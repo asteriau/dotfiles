@@ -62,12 +62,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # The local checkout until it's pushed; then github:asteriau/tachyon.
     tachyon = {
-      url = "git+file:///home/laura/Documents/code/Tachyon";
+      url = "github:asteriau/tachyon";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.quickshell.follows = "quickshell";
-      inputs.home-manager.follows = "hm";
     };
   };
 
